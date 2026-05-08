@@ -1,0 +1,15 @@
+{
+  "name": "meu-primeiro-app-electron",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "author": "Stefani Azevedo",
+  "license": "ISC",
+  "keywords": [],
+  "description": "",
+  "devDependencies": {
+    "electron": "^41.5.0"
+  }
+}
